@@ -8,161 +8,193 @@
 </head>
 <body>
 
-    <header>
+    <header class="site-header">
+        <div class="logo">
+            <h2 class="name">FitForAll</h2>
+        </div>
 
-        <div class="logo"><h2 class="Name">FitForAll</h2></div>
+        <button id="btn" class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.72 5.19h18.56M2.72 11.94h18.56M2.72 18.81h18.56" />
+            </svg>
+        </button>
 
-      
-        <button id="btn"><svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24">
-	<path d="M0 0h24v24H0z" fill="none" />
-	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.72 5.19h18.56M2.72 11.94h18.56M2.72 18.81h18.56" />
-</svg>
-</button>
-
-      </div>
+        <nav class="nav" id="menu">
+            <a href="#about">About us</a>
+            <a href="#classes">Classes</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#shop">Shop</a>
+            <div class="nav-actions">
+                <a class="nav-link-muted" href="#login">Login</a>
+                <a class="btn-primary nav-cta" href="#try">Try for free</a>
+            </div>
+        </nav>
     </header>
-  
-    
-      <nav class="nav" id="menu">
-          <a href="">About us</a>
-          <a href="">Classes</a>
-          <a href="">Live schedule</a>
-          <a href="">Shop</a>
-          
-          <div class="end">
-          <a>Login</a>
-          <a>Try for free</a>
-         </div>
-          </nav>
 
-          <section class="hero">
-            <!-- Texts -->
-            <div>
-       <div class="text-wrapper">
-        <div class="text-header">
-            <h2>Transform Your</h2>
-           <h2>Mind & Body</h2>
-           <h2>From home</h2>
-               </div>
-              <div class="text-content">
-            
-                <p>Join thousands who've discovered inner peace and physical strength through ourexpertly-guided fitness program. Start your transformation today.</p>
-              </div>
+    <main>
+        <section class="hero" id="about">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">Fitness for every body</p>
+                    <div class="text-header">
+                        <h1>
+                            <span>Transform your</span>
+                            <span>mind &amp; body</span>
+                            <span class="accent">from home.</span>
+                        </h1>
+                    </div>
+                    <p class="text-content">
+                        Join thousands who've discovered inner peace and physical strength through our
+                        expertly-guided fitness programs. Start your transformation today.
+                    </p>
 
-              </div>
+                    <div class="price">
+                        <a class="btn-primary" href="#try">Try for free</a>
+                        <a class="btn-secondary" href="#classes">$29.99 / per month</a>
+                    </div>
 
-          <div class="price">
-            <button>Try for free</button> <button>$29.99/per month</button> 
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-value">10k+</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">500+</span>
+                            <span class="stat-label">Workouts</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">4.9</span>
+                            <span class="stat-label">User rating</span>
+                        </div>
+                    </div>
+                </div>
 
-            </div>
-
-            <!-- Image -->
-             <div>
-                <img src="./img/full-shot-man-exercising-yoga-mat.jpg" width="100%" height="100%" alt="">
-             </div>
-
-
-
-
-
-          </section>
-
-
-
-    <div class="second-part">
-        <div class="head">
-            <h3> Your Perfect <span class="tip"> Fitness Journey</span></h3>
-            <p class="node">Whether you are taking your first breath or perfecting your flow, we have the perfect program to elevate your practice</p>
-        </div>
-
-        <div class="packages">
-
-           <div class="box">
-             <div class="title"> Beginner</div>
-             <div class="content">
-                <h3>Build up foundation</h3>
-                <p class="master">Master the foundation with confidence. Buil strength and flexibility from day one with our gentle, beginner-friendly approach.</p>
-
-                <div class="below"> <p class="offer"> Free</p>
-                     <button >Start now</button></div>
-             </div>
-           </div>
-
-            <div class="box">
-             <div class="title"> Intermediate</div>
-             <div class="content">
-                <h3>Power flow intensive</h3>
-                <p class="master"> Ignite your inner fire with dynamic sequences that sculpt your body and sharpen your focus. Perfect for building seriuos stregnth and endurance.</p>
-                <div class="below"> <p class="offer"> $19/month</p> <button>Start now</button></div>
-             </div>
-           </div>
-
-            <div class="box">
-             <div class="title"> All levels</div>
-             <div class="content">
-                <h3>Mindful movement</h3>
-                <p class="master">Discover you found peace through meditation-in-motion. Reduce stress, announce clarity and find your sanity with guided mindful practices</p>
-                <div class="below"> <p class="offer">$25/month</p> <button>Start now</button></div>
-             </div>
-           </div>
-
-        </div>
-    </div>
-
-    <div class="third-part">
-
-        <div class="head">
-            <h3>Why millions choose fitness</h3>
-            <p class="node"> Discover the life-changing benefits that made body fitness the world's most trusted path to wellness</p>
-        </div>
-
-        <div class="packages">
-
-            <div id="box">
-                <div class="content">
-                   <div class="blu">
-                     <h3>Physical strength</h3>
-                    <p class="master" id="cage"> Build your muscle, improve flexibility and perfect your posture while melting away tension and chronic pain</p>
-                   </div>
-                    <div class="diff">  <h3> 30+</h3> 
-                    <p class="master">Active members</p></div>
+                <div class="hero-media">
+                    <img src="./img/full-shot-man-exercising-yoga-mat.jpg" alt="Person practicing yoga on a mat at home" class="hero-image">
                 </div>
             </div>
+        </section>
 
-             <div id="box">
-                <div class="content">
-                   <div class="blu">
-                     <h3>Mental clarity</h3>
-                    <p class="master"> Sharpens focus, banish stress and develops appearance that transforms how you navigate life's challenges</p>
-                   </div>
-                    <div class="diff">  <h3> 500+</h3> 
-                    <p class="master">Active members</p></div>
+        <section class="second-part" id="classes">
+            <div class="section-inner">
+                <div class="head">
+                    <p class="eyebrow">Programs</p>
+                    <h2>Your perfect <span class="tip">fitness journey</span></h2>
+                    <p class="node">Whether you are taking your first breath or perfecting your flow, we have the perfect program to elevate your practice.</p>
+                </div>
+
+                <div class="packages">
+                    <div class="box">
+                        <div class="title">Beginner</div>
+                        <div class="content">
+                            <h3>Build your foundation</h3>
+                            <p class="master">Master the basics with confidence. Build strength and flexibility from day one with our gentle, beginner-friendly approach.</p>
+                            <div class="below">
+                                <p class="offer">Free</p>
+                                <button type="button">Start now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div class="title">Intermediate</div>
+                        <div class="content">
+                            <h3>Power flow intensive</h3>
+                            <p class="master">Ignite your inner fire with dynamic sequences that sculpt your body and sharpen your focus. Perfect for building serious strength and endurance.</p>
+                            <div class="below">
+                                <p class="offer">$19/month</p>
+                                <button type="button">Start now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div class="title">All levels</div>
+                        <div class="content">
+                            <h3>Mindful movement</h3>
+                            <p class="master">Find your calm through meditation in motion. Reduce stress, gain clarity, and build balance with guided mindful practices.</p>
+                            <div class="below">
+                                <p class="offer">$25/month</p>
+                                <button type="button">Start now</button>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
 
-             <div id="box">
-                <div class="content">
-                   <div class="blu">
-                     <h3>Boundless energy</h3>
-                    <p class="master"> Experience sustained, healthy and positive energy that circulates through every aspect of your day</p>
-                   </div>
-                    <div class="diff">  <h3> 4.9k+</h3> 
-                    <p class="master">Active members</p></div>
+        <section class="third-part" id="benefits">
+            <div class="section-inner">
+                <div class="head head-light">
+                    <p class="eyebrow eyebrow-light">Why FitForAll</p>
+                    <h2>Why millions choose fitness</h2>
+                    <p class="node">Discover the life-changing benefits that make fitness the world's most trusted path to wellness.</p>
+                </div>
+
+                <div class="packages">
+                    <div class="feature-card">
+                        <div class="content">
+                            <div class="blu">
+                                <h3>Physical strength</h3>
+                                <p class="master">Build muscle, improve flexibility, and perfect your posture while melting away tension and chronic pain.</p>
+                            </div>
+                            <div class="diff">
+                                <h3>30+</h3>
+                                <p class="master">Expert trainers</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="content">
+                            <div class="blu">
+                                <h3>Mental clarity</h3>
+                                <p class="master">Sharpen focus, banish stress, and develop presence that transforms how you navigate life's challenges.</p>
+                            </div>
+                            <div class="diff">
+                                <h3>500+</h3>
+                                <p class="master">Guided sessions</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="content">
+                            <div class="blu">
+                                <h3>Boundless energy</h3>
+                                <p class="master">Experience sustained, healthy energy that carries through every part of your day.</p>
+                            </div>
+                            <div class="diff">
+                                <h3>4.9k+</h3>
+                                <p class="master">Happy members</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="content">
+                            <div class="blu">
+                                <h3>Emotional balance</h3>
+                                <p class="master">Build inner peace and emotional resilience through mindful breathing and movement techniques.</p>
+                            </div>
+                            <div class="diff">
+                                <h3>24/7</h3>
+                                <p class="master">Access anywhere</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
+    </main>
 
-             <div id="box">
-                <div class="content">
-                   <div class="blu">
-                     <h3>Emotional balance</h3>
-                    <p class="master"> Experience deep inner peace and emotional resellience through powerful blabla and blablabla technique </p>
-                   </div>
-                    <div class="diff">  <h3> 24/7</h3> 
-                    <p class="master">Active</p></div>
-                </div>
-            </div>
+    <footer class="site-footer" id="shop">
+        <div class="section-inner footer-inner">
+            <p class="footer-brand">FitForAll</p>
+            <p class="footer-note">Move well. Feel well. Live well.</p>
         </div>
-    </div>
+    </footer>
+
     <script src="./main.js"></script>
 </body>
 </html>
